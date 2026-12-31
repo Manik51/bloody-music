@@ -1,0 +1,79 @@
+name: Release Bloody Music
+
+# Publishes a GitHub Release with the Android phone APK.
+# GitHub automatically attaches "Source code (zip)" and "Source code (tar.gz)".
+# Run it by pushing a version tag (for example v2.0.25) or manually from
+# Actions -> Release Bloody Music -> Run workflow.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version, for example v2.0.25"
+        required: true
+        default: "v2.0.25"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: "21"
+          distribution: "temurin"
+
+      - name: Accept Android SDK licences
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Build Bloody Music phone release APK
+        run: ./gradlew :android:assemblePhoneRelease --no-daemon
+
+      - name: Name the APK for the release
+        id: apk
+        run: |
+          version="${{ github.event.inputs.version || github.ref_name }}"
+          mkdir -p dist
+          cp android/build/outputs/apk/phone/release/*.apk "dist/BloodyMusic-${version}-android-phone.apk"
+          ls -lh dist
+          echo "version=${version}" >> "$GITHUB_OUTPUT"
+
+      - name: Publish GitHub Release (APK + source code)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.apk.outputs.version }}
+          name: Bloody Music ${{ steps.apk.outputs.version }}
+          generate_release_notes: true
+          files: dist/BloodyMusic-*-android-phone.apk
+          body: |
+            ## 🩸 Bloody Music ${{ steps.apk.outputs.version }}
+
+            Free & open-source music player — **no ads, no account.**
+            Stream, download offline, synced lyrics, internet radio, podcasts,
+            FLAC and a studio equaliser, in a blood-red liquid-glass design.
+
+            ### 📱 Download
+            - **Android phone / tablet:** `BloodyMusic-${{ steps.apk.outputs.version }}-android-phone.apk` below (Android 8.0+)
+            - **Source code:** GitHub's automatic *Source code (zip / tar.gz)* below
+
+            ### 🔜 Coming soon
+            - 📺 Android TV
+            - 🪟 Windows
+            - 🐧 Linux
+
+            > Install note: Android may ask you to allow installs from your
+            > browser/files app once. Only download Bloody Music from this
+            > repository's Releases page.
+
+            Built on the open-source 1-wave player (GPL-3.0) — see README credits.

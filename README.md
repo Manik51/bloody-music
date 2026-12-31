@@ -243,19 +243,13 @@ reports include the version, platform and steps to reproduce.
 For security issues, please follow [SECURITY.md](SECURITY.md) instead of opening a
 public issue.
 
-## Credits &amp; licence
-
-Bloody Music is a rebranded, blood-themed edition built on the open-source
-[**1-wave**](https://github.com/xskysharma/1-wave) music player by
-[xskysharma](https://github.com/xskysharma), and on the open-source components
-listed in [`licences/LICENCES.txt`](licences/LICENCES.txt) — including NewPipe
-Extractor, yt-dlp, FFmpeg, Kotlin, Jetpack Compose / Compose Multiplatform,
-Media3, Coil and OkHttp. Thank you to every upstream author and contributor.
+## Licence
 
 Licensed under the **GNU General Public License v3.0** — see [LICENSE](LICENSE).
-If you redistribute Bloody Music or a modified version, the GPL requires you to
-share the corresponding source code under the same licence and keep the original
-copyright and licence notices.
+Third-party open-source components and their notices are listed in
+[`licences/LICENCES.txt`](licences/LICENCES.txt).
+
+<sub>Based on the open-source [1-wave](https://github.com/xskysharma/1-wave) player by xskysharma, under GPL-3.0.</sub>
 
 ---
 

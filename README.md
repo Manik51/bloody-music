@@ -1,153 +1,270 @@
+<div align="center">
+
+<img src="docs/assets/banner.png" alt="Bloody Music — free and open-source music player for Android, Android TV, Windows and Linux" width="100%">
+
 # Bloody Music
 
-## 🩸 A Blood-Themed Music Player for Android
+### Free &amp; open-source music player for Android, Android TV, Windows and Linux
 
-**Bloody Music** is a premium, blood-themed music player for Android featuring liquid glass UI, neon ambient lighting, and a unique Blood Drop + Music Note identity. Built with Kotlin and Jetpack Compose, it offers a dark, immersive experience with sophisticated visual effects and smooth animations.
+**Stream, download and play your music offline — with synced lyrics, internet radio,
+podcasts, playlists, a studio-grade equaliser and a blood-red liquid-glass design.
+No ads, no account — just your music.**
 
----
+[![License: GPL v3](https://img.shields.io/badge/License-GPL--3.0-B71C1C.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Android%20TV%20%7C%20Windows%20%7C%20Linux-121216.svg)](#download)
+[![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84.svg?logo=android&logoColor=white)](#download)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF.svg?logo=kotlin&logoColor=white)](#tech-stack)
+[![Version](https://img.shields.io/badge/Version-2.0.25-E53935.svg)](gradle.properties)
+[![Build APK](https://github.com/Manik51/bloody-music/actions/workflows/android-apk.yml/badge.svg)](https://github.com/Manik51/bloody-music/actions/workflows/android-apk.yml)
+[![GitHub stars](https://img.shields.io/github/stars/Manik51/bloody-music?style=social)](https://github.com/Manik51/bloody-music/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/Manik51/bloody-music)](https://github.com/Manik51/bloody-music/issues)
 
-## 📱 **Screenshots**
+[Download](#download) · [Features](#features) · [Screenshots](#screenshots) ·
+[Build from source](#build-from-source) · [FAQ](#faq) · [Contributing](CONTRIBUTING.md)
 
-| Screen | Description |
-|--------|-------------|
-| **Home** | Liquid glass cards with ambient neon lighting |
-| **Now Playing** | Full-screen playback with crimson accents |
-| **Settings** | Blood-themed preferences and about screen |
-| **Splash Screen** | Animated crimson waves + music note emblem |
-
-*(Screenshots to be added after phone installation)*
-
----
-
-## 🌟 **Features**
-
-### **Visual Design**
-- **Blood Drop + Music Note Adaptive Icon** - Unique blood-red icon that merges a drop with a music note
-- **Liquid Glass UI** - Reflective rim effects on all cards and panes with subtle glow
-- **3-Light Ambient System** - Dynamic lighting that responds to album art
-  - Active: Album-art reflection + neon blue (#00B0FF)
-  - Idle: Blood crimson (#E53935) + neon blue + deep emerald (#00C853)
-- **Neon Ambient Lighting** - Color schemes that adapt to music currently playing
-
-### **Gameplay Features**
-- **Smooth Playback** - ExoPlayer integration with gapless audio
-- **Material-inspired Controls** - Play, pause, next, previous with blood-red accents
-- **Library Management** - Local files, playlists, and music collection organization
-- **Dark Mode Optimized** - Full dark theme with #121216 obsidian background
-
-### **Technical**
-- **Pure Code Splash Screen** - Vector-based animation (no raster images)
-- **Adaptive Icon Support** - Works across all Android versions (API 24+)
-- **GitHub Actions** - Automated Release APK builds
-- **Open Source Licenses** - GPL-3.0 + 40+ third-party licenses
+</div>
 
 ---
 
-## 🛠️ **Technical Details**
+## What is Bloody Music?
 
-### **Built With**
-- **Language**: Kotlin + Jetpack Compose
-- **Audio**: ExoPlayer 3
-- **Min SDK**: 24 (Android 7.0 Nougat)
-- **Target SDK**: 34 (Android 14)
-- **Architecture**: Arm64 v8a
+**Bloody Music** is a free, open-source music player and streaming app built with
+**Kotlin and Jetpack Compose**. One codebase powers the **Android phone app, the
+Android TV app, and the Windows / Linux desktop apps**, so your library, playlists
+and sound settings feel the same everywhere.
 
-### **Project Structure**
-```
-bloody-music/
-├── android/              # Full Kotlin/Compose Android project
-├── .github/workflows/    # Automated APK build workflows
-├── shared/               # Common UI and logic code
-├── LICENCES.txt          # GPL-3.0 + 40+ third-party licenses
-└── README.md             # This file
-```
+Search and stream songs, albums, artists and podcasts, download tracks for offline
+listening, play your own local files (including **FLAC**), tune in to **internet
+radio**, follow **synced lyrics**, and shape the sound with a built-in **equaliser
+and Studio effects** — all wrapped in a dark, blood-red, liquid-glass interface with
+ambient lighting that follows your album art.
 
-### **Key UI Components**
-- `Menus.kt` - Main menu with Opening() splash screen
-- `NowPlaying.kt` - Currently playing track display
-- `About.kt` - Developer info and GitHub link
-- `Accents.kt` - Blood red color palette (#B71C1C, #E53935)
-- `Wash.kt` - 3-light ambient lighting system
-- `Kit.kt` - Liquid glass and card effects
-- `Shapes.kt` - Conditional glass/soft card rendering
+> Bloody Music is an independent open-source project. It is not affiliated with
+> YouTube, Google, Spotify, Apple or any other music service mentioned in this
+> repository. All trademarks belong to their respective owners.
 
----
+## Screenshots
 
-## 📥 **Installation**
+| Explore & charts | Now Playing | Music video |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/01-explore.jpg" width="220" alt="Bloody Music explore screen with India video charts, languages and top artists"> | <img src="docs/screenshots/02-now-playing.jpg" width="220" alt="Bloody Music now playing screen with full-screen album art and playback controls"> | <img src="docs/screenshots/03-video-player.jpg" width="220" alt="Bloody Music music video player with Song and Video toggle"> |
+| **Search — "Hi, I'm Blood"** | **Library** | **Studio equaliser** |
+| <img src="docs/screenshots/04-search.jpg" width="220" alt="Bloody Music search screen - Hi, I'm Blood - search songs, artists, lyrics and links"> | <img src="docs/screenshots/05-library.jpg" width="220" alt="Bloody Music library with liked songs, downloads, local files and playlists"> | <img src="docs/screenshots/06-studio.jpg" width="220" alt="Bloody Music Studio with spectrum, bass, clarity, warmth, width and room controls"> |
+| **Sound & quality** | **Settings** | **About** |
+| <img src="docs/screenshots/07-sound.jpg" width="220" alt="Bloody Music sound settings with master preset, streaming quality and Studio"> | <img src="docs/screenshots/08-settings.jpg" width="220" alt="Bloody Music settings - appearance, player, lyrics, sound, car and library"> | <img src="docs/screenshots/09-about.jpg" width="220" alt="Bloody Music about screen - version 2.0.25, no ads and no account, by Manik"> |
 
-### **From Source**
+## Features
+
+### 🎧 Listening
+
+- **Stream music &amp; podcasts** — search songs, albums, artists and podcasts, with
+  home feed, explore, charts, new releases and recommendations by country/language
+- **Offline downloads** — download tracks and albums for offline playback, with
+  quality choice, Wi-Fi-only option, download location and parallel downloads
+- **Local music player** — play audio files already on your device, FLAC included,
+  organised alongside your streamed library
+- **Internet radio** — live stations from around the world, plus your own custom
+  station name/address
+- **Free FLAC music** — concerts and albums section for lossless listening
+- **Your own music server** — connect Navidrome, Gonic, Ampache and other
+  Subsonic-compatible servers; files play as they are, lossless included
+- **Queue, radio stations &amp; automix** — play next, add to queue, start an endless
+  station from any song, shuffle liked songs or downloads
+
+### 📝 Lyrics &amp; library
+
+- **Synced lyrics** in the player and in media controls / notifications, with size
+  and timing-offset controls
+- **Multi-script lyrics** — original script, Latin transliteration, or both
+  (Hindi, Punjabi, Urdu, Korean, Russian, Greek, Tamil and more)
+- **Playlists &amp; liked songs** — create, rename, reorder and download playlists;
+  follow artists, keep albums and podcasts in your library
+- **Bring your music** — import playlists and liked songs from Spotify, Apple
+  Music, YouTube Music, Deezer, Tidal or a file
+- **Backup &amp; restore** — likes, playlists, listening history and settings in one
+  backup file; listening statistics ("In numbers") and a listening diary
+
+### 🔊 Studio sound
+
+- **10-band equaliser** with presets, fine parametric bands and AutoEq headphone
+  correction curves
+- **Sound shaping** — bass, clarity, warmth, stereo width, room/reverb and mood
+  remixes (Slowed, Nightcore, Concert, Vinyl, Club and more)
+- **Speed &amp; pitch control**, **crossfade** (0–12 s), gapless album playback and
+  loudness levelling
+- **Quality control** — separate streaming quality for Wi-Fi and mobile data, and a
+  separate download quality
+
+### 📱 Every screen you own
+
+- **Android phone &amp; tablet** — liquid-glass UI, ambient album-art lighting,
+  home-screen widget, lock-screen player, picture-in-picture mini player,
+  sleep timer and app shortcuts
+- **Android TV** — dedicated TV build with remote-friendly navigation
+- **Windows &amp; Linux desktop** — native desktop app with sidebar library,
+  keyboard shortcuts, media keys and voice search (optional voice pack)
+- **Android Auto &amp; car mode**, Bluetooth car-audio detection, and **casting** to
+  Chromecast / TV / speakers on your home network
+
+### 🎨 Design &amp; personalisation
+
+- **Blood identity** — blood-red accent (`#E53935` / `#B71C1C`) on an obsidian dark
+  theme, liquid-glass cards and frosted panels
+- Accent colours, themes, fonts (Inter, Manrope, Poppins, Outfit, DM Sans,
+  Plus Jakarta Sans, Figtree, Literata, JetBrains Mono), layout and language options
+- Animated splash/opening, living background and album-art ambient lighting
+
+### 🔒 Privacy &amp; freedom
+
+- **Free and open source** under the GPL-3.0 licence — inspect, build and modify it
+- **No ads and no account** — listening history is counted on your device only; your library, likes and history live
+  on your device, with backup/export under your control
+- Server passwords stay on the device; clear listening history or playback cache
+  any time from Settings
+
+## Download
+
+| Platform | Status | Requirement |
+| --- | --- | --- |
+| 📱 Android phone / tablet | ✅ **Available** — APK in [Releases](https://github.com/Manik51/bloody-music/releases) | Android 8.0+ (API 26+) |
+| 📺 Android TV | 🔜 **Coming soon** — TV build exists in source, testing in progress | Android TV, API 26+ |
+| 🪟 Windows | 🔜 **Coming soon** — desktop app in source, Bloody Music packaging in progress | Windows x64 & ARM64 |
+| 🐧 Linux | 🔜 **Coming soon** — desktop app in source, Bloody Music packaging in progress | Linux x64 |
+
+Download the phone APK and the full source code from the
+[**Releases**](https://github.com/Manik51/bloody-music/releases) page — every
+release carries the APK plus GitHub's automatic **Source code (zip / tar.gz)**
+archives. Developers can also build any platform from source, see
+[Build from source](#build-from-source).
+
+> Installing an APK from outside an app store: Android will ask you to allow
+> installs from your browser/files app once. Only download Bloody Music from this
+> repository's Releases page.
+
+## Build from source
+
+Requirements: **JDK 21**, Android SDK (for the Android app), and Git.
+
 ```bash
-# Clone the repository
 git clone https://github.com/Manik51/bloody-music.git
 cd bloody-music
 
-# Build the Release APK
+# Android phone release APK
 ./gradlew :android:assemblePhoneRelease
+# → android/build/outputs/apk/phone/release/*.apk
 
-# The APK will be at:
-# android/build/outputs/apk/phone/release/*.apk
+# Android TV release APK
+./gradlew :android:assembleTvRelease
+
+# Desktop app (Windows / Linux) — no Android SDK needed
+./gradlew -Pdesktop :desktop:run
 ```
 
-### **Pre-built APK**
-Release APKs are available in the [Releases](https://github.com/Manik51/bloody-music/releases) section.
+The current version is defined in [`gradle.properties`](gradle.properties)
+(`app.version` / `app.code`). Release signing uses an optional
+`keystore/keystore.properties` file (never committed); without it, release builds
+fall back to the debug signing key for local testing.
+
+## Tech stack
+
+| Area | Technology |
+| --- | --- |
+| Language | Kotlin |
+| UI | Jetpack Compose (Android) · Compose Multiplatform (desktop) |
+| Playback | AndroidX Media3 / ExoPlayer, FFmpeg (desktop &amp; sound) |
+| Streaming sources | NewPipe Extractor, yt-dlp (Android), Radio Browser |
+| Images / network | Coil, OkHttp (DNS-over-HTTPS) |
+| Data | Kotlinx Serialization, coroutines |
+| Min / target SDK | API 26 (Android 8.0) / API 36 |
+| Package IDs | `app.bloodymusic.player` (phone) · `app.bloodymusic.tv` (TV) |
+| CI | GitHub Actions — APK, Android packages, desktop, PR tests |
+
+## Project structure
+
+```text
+bloody-music/
+├── android/            # Android phone + Android TV app (flavours: phone, tv)
+├── desktop/            # Windows / Linux desktop app (+ Rust voice helper)
+├── shared/             # Shared Kotlin/Compose UI, audio, data and cast code
+│   ├── src/app/bbmplay/
+│   │   ├── audio/      # Player, equaliser/DSP, automix, lyrics sync
+│   │   ├── cast/       # Chromecast / home-network casting
+│   │   ├── data/       # Library, downloads, lyrics, radio, import, sources
+│   │   └── ui/         # Screens: Home, Explore, Library, Player, Studio…
+│   └── res/            # Shared fonts and resources
+├── docs/
+│   ├── assets/         # Logo and banner used by this README
+│   └── screenshots/    # App screenshots for README / store listings
+├── packaging/          # Desktop packaging (Windows installer, .deb, AppImage)
+├── licences/           # Third-party licence texts shipped with the app
+├── .github/workflows/  # CI: Android APK, packages, desktop, PR tests
+├── LICENSE             # GPL-3.0
+└── SECURITY.md         # How to report a vulnerability
+```
+
+## FAQ
+
+**Is Bloody Music free?**
+Yes. Bloody Music is free and open-source software under the GPL-3.0 licence.
+
+**Can I listen offline?**
+Yes. Download songs, albums and playlists inside the app and play them without a
+network connection. Your own local files always work offline.
+
+**Does it work on Android TV?**
+Yes — there is a dedicated `tv` build with remote-friendly navigation, separate
+from the phone build.
+
+**Is there a Windows or Linux version?**
+Yes. The same codebase builds a desktop app for Windows (x64/ARM64) and Linux (x64).
+
+**Do I need an account?**
+No account is needed to start listening. Your likes, playlists and history are
+stored on your device and can be backed up to a file.
+
+**Can I import my playlists from Spotify / Apple Music / YouTube Music?**
+Yes — use **Bring your music** in the app to import playlists and liked songs from
+Spotify, Apple Music, YouTube Music, Deezer, Tidal or a file.
+
+**Does it support FLAC and lossless audio?**
+Yes, for local files, free FLAC concerts/albums and your own Subsonic/Navidrome
+server. Streamed quality depends on what the source provides.
+
+**What Android version do I need?**
+Android 8.0 (API 26) or newer.
+
+## Contributing
+
+Bug reports, feature ideas and pull requests are welcome. Please read
+[CONTRIBUTING.md](CONTRIBUTING.md) first, and use the
+[issue templates](https://github.com/Manik51/bloody-music/issues/new/choose) so
+reports include the version, platform and steps to reproduce.
+
+For security issues, please follow [SECURITY.md](SECURITY.md) instead of opening a
+public issue.
+
+## Credits &amp; licence
+
+Bloody Music is a rebranded, blood-themed edition built on the open-source
+[**1-wave**](https://github.com/xskysharma/1-wave) music player by
+[xskysharma](https://github.com/xskysharma), and on the open-source components
+listed in [`licences/LICENCES.txt`](licences/LICENCES.txt) — including NewPipe
+Extractor, yt-dlp, FFmpeg, Kotlin, Jetpack Compose / Compose Multiplatform,
+Media3, Coil and OkHttp. Thank you to every upstream author and contributor.
+
+Licensed under the **GNU General Public License v3.0** — see [LICENSE](LICENSE).
+If you redistribute Bloody Music or a modified version, the GPL requires you to
+share the corresponding source code under the same licence and keep the original
+copyright and licence notices.
 
 ---
 
-## 🎨 **Branding & Identity**
+<div align="center">
 
-### **Color Palette**
-| Color | Hex | Usage |
-|-------|-----|-------|
-| **Blood Red** | `#B71C1C` | Primary accent, play buttons, highlights |
-| **Crimson** | `#E53935` | Secondary accents, states |
-| **Obsidian Dark** | `#121216` | Main UI background |
-| **Neon Blue** | `#00B0FF` | Ambient lighting, active states |
-| **Emerald** | `#00C853` | Ambient lighting, secondary accents |
+**Bloody Music — stream it, download it, own your sound.** 🩸🎵
 
-### **Typography**
-- **Primary Font**: Roboto Mono (monospace, complements Blood language theme)
-- **Display Font**: Nunito (rounded, modern for headings)
+Made by **Manik** — [@Manik51 on GitHub](https://github.com/Manik51) · [@manik51 on X](https://x.com/manik51) ·
+[Report a bug](https://github.com/Manik51/bloody-music/issues/new?template=bug_report.yml) ·
+[Request a feature](https://github.com/Manik51/bloody-music/issues/new?template=feature_request.yml)
 
-### **Iconography**
-- **App Icon**: Blood Drop + Music Note silhouette (512×512 px scalable vector)
-- **Adaptive Icon**: Foreground (blood-drop-note) + Background (charcoal circle)
-- **Notification Icon**: 24×24 dp, single color (blood red or white)
-
----
-
-## 📄 **License**
-
-This project is licensed under the **GPL-3.0 License** - see the [LICENSE](LICENSE) file for details.
-
-The project also includes 40+ third-party licenses in [LICENCES.txt](LICENCES.txt).
-
----
-
-## 🤝 **Contributing**
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/bloody-feature`)
-3. Commit your changes (`git commit -m 'Add some bloody feature'`)
-4. Push to the branch (`git push origin feature/bloody-feature`)
-5. Open a Pull Request
-
----
-
-## 📞 **Contact**
-
-- **GitHub**: [@Manik51](https://github.com/Manik51)
-- **Repository**: [bloody-music](https://github.com/Manik51/bloody-music)
-
----
-
-## 🙏 **Acknowledgments**
-
-- Inspired by the need for privacy-first, ad-free music players
-- Built with open-source libraries and third-party contributions
-- Special thanks to all contributors who helped shape Bloody Music
-
----
-
-*Bloody Music - Native. Pure. Unstoppable.*
-
-*(c) 2026 Bloody Music Project*
+</div>

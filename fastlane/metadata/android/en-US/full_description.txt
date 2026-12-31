@@ -1,0 +1,20 @@
+Bloody Music is a free and open-source music player for Android, Android TV,
+Windows and Linux, built with Kotlin and Jetpack Compose.
+
+Stream songs, albums, artists and podcasts, download tracks for offline
+listening, play your own local files including FLAC, tune in to internet
+radio, follow synced lyrics in many scripts, and shape your sound with a
+10-band equaliser, Studio effects, crossfade and gapless playback.
+
+Features:
+- Offline downloads with quality, Wi-Fi-only and location controls
+- Local music library, playlists, liked songs and listening statistics
+- Import playlists from Spotify, Apple Music, YouTube Music, Deezer or Tidal
+- Internet radio and free FLAC concerts/albums
+- Your own Navidrome/Subsonic music server, lossless included
+- Synced lyrics with transliteration for Hindi, Punjabi, Urdu and more
+- Android TV build, Android Auto, widget, lock-screen and PiP player
+- Backup and restore your library to a file; no account needed
+
+Bloody Music is independent open-source software (GPL-3.0), built on the
+1-wave player. It is not affiliated with YouTube, Google, Spotify or Apple.

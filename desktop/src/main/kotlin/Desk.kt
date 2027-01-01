@@ -1,6 +1,7 @@
 package app.bbmplay
 
 import androidx.compose.ui.graphics.asSkiaBitmap
+import androidx.compose.ui.graphics.toComposeImageBitmap
 import androidx.compose.ui.graphics.asComposeRenderEffect
 import androidx.compose.ui.text.platform.Font
 import androidx.compose.ui.text.font.*

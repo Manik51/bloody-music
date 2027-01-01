@@ -14,7 +14,7 @@ No ads, no account — just your music.**
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Android%20TV%20%7C%20Windows%20%7C%20Linux-121216.svg)](#download)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84.svg?logo=android&logoColor=white)](#download)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF.svg?logo=kotlin&logoColor=white)](#tech-stack)
-[![Version](https://img.shields.io/badge/Version-2.0.26-E53935.svg)](gradle.properties)
+[![Version](https://img.shields.io/badge/Version-2.0.27-E53935.svg)](gradle.properties)
 [![Build APK](https://github.com/Manik51/bloody-music/actions/workflows/android-apk.yml/badge.svg)](https://github.com/Manik51/bloody-music/actions/workflows/android-apk.yml)
 [![GitHub stars](https://img.shields.io/github/stars/Manik51/bloody-music?style=social)](https://github.com/Manik51/bloody-music/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/Manik51/bloody-music)](https://github.com/Manik51/bloody-music/issues)

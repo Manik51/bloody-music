@@ -1,0 +1,1 @@
+White headphone signature and developer photo now show inside the desktop app and About page.

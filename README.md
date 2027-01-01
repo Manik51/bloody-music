@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/logo.png" alt="Bloody Music — free and open-source music player for Android, Android TV, Windows and Linux" width="320">
+<img src="docs/assets/banner.png" alt="Bloody Music — free and open-source music player for Android, Android TV, Windows and Linux" width="100%">
 
 # Bloody Music
 
@@ -18,6 +18,25 @@ No ads, no account — just your music.**
 [![Build APK](https://github.com/Manik51/bloody-music/actions/workflows/android-apk.yml/badge.svg)](https://github.com/Manik51/bloody-music/actions/workflows/android-apk.yml)
 [![GitHub stars](https://img.shields.io/github/stars/Manik51/bloody-music?style=social)](https://github.com/Manik51/bloody-music/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/Manik51/bloody-music)](https://github.com/Manik51/bloody-music/issues)
+
+
+<div align="center">
+
+<img src="docs/assets/signature.png" alt="Bloody Music signature — white headphones with glossy red drips" width="180">
+
+### ⬇️ Get Bloody Music
+
+[![GitHub Release](https://img.shields.io/badge/GitHub-Release%20APK%20%7C%20Windows%20%7C%20Linux-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manik51/bloody-music/releases/latest)
+[![Orion Store](https://img.shields.io/badge/Orion%20Store-Android%20%7C%20Android%20TV-E53935?style=for-the-badge)](https://github.com/RookieEnough/Orion-Data/issues/6193)
+[![IzzyOnDroid](https://img.shields.io/badge/IzzyOnDroid-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://codeberg.org/IzzyOnDroid/repodata/issues/1308)
+[![winget](https://img.shields.io/badge/winget-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/microsoft/winget-pkgs/pull/524586)
+[![Obtainium](https://img.shields.io/badge/Obtainium-Add%20from%20GitHub-7F52FF?style=for-the-badge)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Manik51/bloody-music)
+
+**Android / Android TV:** GitHub Release APK · Orion Store · IzzyOnDroid · Obtainium  
+**Windows:** GitHub Release installer · `winget install Manik51.BloodyMusic`  
+**Linux:** GitHub Release .deb / AppImage
+
+</div>
 
 [Download](#download) · [Features](#features) · [Screenshots](#screenshots) ·
 [Build from source](#build-from-source) · [FAQ](#faq) · [Contributing](CONTRIBUTING.md)

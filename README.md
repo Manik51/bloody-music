@@ -28,11 +28,10 @@ No ads, no account — just your music.**
 
 [![GitHub Release](https://img.shields.io/badge/GitHub-Release%20APK%20%7C%20Windows%20%7C%20Linux-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manik51/bloody-music/releases/latest)
 [![Orion Store](https://img.shields.io/badge/Orion%20Store-Android%20%7C%20Android%20TV-E53935?style=for-the-badge)](https://github.com/RookieEnough/Orion-Data/issues/6193)
-[![IzzyOnDroid](https://img.shields.io/badge/IzzyOnDroid-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://codeberg.org/IzzyOnDroid/repodata/issues/1308)
 [![winget](https://img.shields.io/badge/winget-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/microsoft/winget-pkgs/pull/524586)
 [![Obtainium](https://img.shields.io/badge/Obtainium-Add%20from%20GitHub-7F52FF?style=for-the-badge)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Manik51/bloody-music)
 
-**Android / Android TV:** GitHub Release APK · Orion Store · IzzyOnDroid · Obtainium  
+**Android / Android TV:** GitHub Release APK · Orion Store · Obtainium  
 **Windows:** GitHub Release installer · `winget install Manik51.BloodyMusic`  
 **Linux:** GitHub Release .deb / AppImage
 

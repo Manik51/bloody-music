@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/banner.png" alt="Bloody Music — free and open-source music player for Android, Android TV, Windows and Linux" width="100%">
+<img src="docs/assets/logo.png" alt="Bloody Music — free and open-source music player for Android, Android TV, Windows and Linux" width="320">
 
 # Bloody Music
 

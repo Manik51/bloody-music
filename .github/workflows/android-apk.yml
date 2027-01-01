@@ -31,11 +31,36 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
+      - name: Configure permanent release signing
+        if: github.event_name != 'pull_request'
+        env:
+          SIGNING_PASSWORD: ${{ secrets.BLOODY_MUSIC_SIGNING_PASSWORD }}
+        run: |
+          test -n "$SIGNING_PASSWORD"
+          mkdir -p keystore
+          base64 --decode .github/signing/bloody-music-release.jks.enc.b64 | openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -pass pass:"$SIGNING_PASSWORD" -out keystore/bloody-music-release.jks
+          cat > keystore/keystore.properties <<EOF
+          storeFile=keystore/bloody-music-release.jks
+          storePassword=$SIGNING_PASSWORD
+          keyAlias=bloody-music
+          keyPassword=$SIGNING_PASSWORD
+          EOF
+          chmod 600 keystore/bloody-music-release.jks keystore/keystore.properties
+
       - name: Build Bloody Music Phone Release APK
         run: bash gradlew :android:assemblePhoneRelease --no-daemon
 
       - name: Build Bloody Music TV Release APK
         run: bash gradlew :android:assembleTvRelease --no-daemon
+
+      - name: Verify permanent signing certificate
+        if: github.event_name != 'pull_request'
+        run: |
+          APKSIGNER="$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort -V | tail -1)"
+          for apk in android/build/outputs/apk/phone/release/*.apk android/build/outputs/apk/tv/release/*.apk; do
+            echo "== $apk"
+            "$APKSIGNER" verify --print-certs "$apk" | grep -E 'Signer #1 certificate (DN|SHA-256 digest)'
+          done
 
       - name: Upload Phone APK Artifact
         uses: actions/upload-artifact@v4

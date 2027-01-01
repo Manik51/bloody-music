@@ -711,7 +711,7 @@ class Updates(private val app: Bbm) {
         }
     }
     private fun plain(e: Exception) = if (e is java.net.UnknownHostException) "no connection" else e.message ?: "try again"
-    companion object { const val REPO = "bloodymusic/bloody-music"
+    companion object { const val REPO = "Manik51/bloody-music"
         fun newer(a: String, b: String): Boolean { fun p(v: String) = v.substringBefore('-').split('.').map { it.toIntOrNull() ?: 0 }
             val x = p(a); val y = p(b); for (i in 0 until maxOf(x.size, y.size)) { val d = (x.getOrNull(i) ?: 0) - (y.getOrNull(i) ?: 0); if (d != 0) return d > 0 }; return false } }
 }

@@ -10,7 +10,7 @@ import kotlinx.coroutines.*
  * On a listener's computer that is all there from the first moment, instead of being put together piece by piece out of many files.
  */
 internal object Learn {
-    val on = !System.getenv("ONEWAVE_LEARN").isNullOrBlank()
+    val on = !System.getenv("BLOODY_MUSIC_LEARN").isNullOrBlank()
 
     /** To be called before the first picture, so that no page asks the network. */
     fun fill(app: Bbm) { YtMusic.region = "IN"; YtMusic.language = "en"

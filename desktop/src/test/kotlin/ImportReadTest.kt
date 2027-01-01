@@ -27,7 +27,7 @@ class ImportReadTest {
             val key = i % 9999
             PlaylistFiles.Item("Track, \"$key\"", "Artist $key", 213, key.toString().padStart(11, '0'))
         }
-        val doc = PlaylistFiles.Document("1-wave/1", "Mix", rows)
+        val doc = PlaylistFiles.Document("Bloody Music/1", "Mix", rows)
         assertEquals(doc, PlaylistFiles.read(PlaylistFiles.encode(doc)))
         val csv = Import.read(PlaylistFiles.csv(rows)).wanted
         assertEquals(rows, csv.map { PlaylistFiles.Item(it.title, it.artist, it.seconds, it.video) })

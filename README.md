@@ -14,7 +14,7 @@ No ads, no account — just your music.**
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Android%20TV%20%7C%20Windows%20%7C%20Linux-121216.svg)](#download)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84.svg?logo=android&logoColor=white)](#download)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF.svg?logo=kotlin&logoColor=white)](#tech-stack)
-[![Version](https://img.shields.io/badge/Version-2.0.25-E53935.svg)](gradle.properties)
+[![Version](https://img.shields.io/badge/Version-2.0.26-E53935.svg)](gradle.properties)
 [![Build APK](https://github.com/Manik51/bloody-music/actions/workflows/android-apk.yml/badge.svg)](https://github.com/Manik51/bloody-music/actions/workflows/android-apk.yml)
 [![GitHub stars](https://img.shields.io/github/stars/Manik51/bloody-music?style=social)](https://github.com/Manik51/bloody-music/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/Manik51/bloody-music)](https://github.com/Manik51/bloody-music/issues)
@@ -127,14 +127,15 @@ ambient lighting that follows your album art.
 | Platform | Status | Requirement |
 | --- | --- | --- |
 | 📱 Android phone / tablet | ✅ **Available** — APK in [Releases](https://github.com/Manik51/bloody-music/releases) | Android 8.0+ (API 26+) |
-| 📺 Android TV | 🔜 **Coming soon** — TV build exists in source, testing in progress | Android TV, API 26+ |
-| 🪟 Windows | 🔜 **Coming soon** — desktop app in source, Bloody Music packaging in progress | Windows x64 & ARM64 |
-| 🐧 Linux | 🔜 **Coming soon** — desktop app in source, Bloody Music packaging in progress | Linux x64 |
+| 📺 Android TV | ✅ **Available** — TV APK in [Releases](https://github.com/Manik51/bloody-music/releases) | Android TV, API 26+ |
+| 🪟 Windows | ✅ **Available** — installer + portable ZIP in [Releases](https://github.com/Manik51/bloody-music/releases) | Windows x64 & ARM64 |
+| 🐧 Linux | ✅ **Available** — .deb + AppImage in [Releases](https://github.com/Manik51/bloody-music/releases) | Linux x64 |
 
-Download the phone APK and the full source code from the
+Download the Android phone/TV APKs, Windows installer/portable ZIP,
+Linux .deb/AppImage and the full source code from the
 [**Releases**](https://github.com/Manik51/bloody-music/releases) page — every
-release carries the APK plus GitHub's automatic **Source code (zip / tar.gz)**
-archives. Developers can also build any platform from source, see
+release also carries GitHub's automatic **Source code (zip / tar.gz)**
+archives and a `SHA256SUMS.txt` checksum file. Developers can also build any platform from source, see
 [Build from source](#build-from-source).
 
 > Installing an APK from outside an app store: Android will ask you to allow

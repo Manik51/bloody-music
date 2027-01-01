@@ -55,7 +55,7 @@ Type: files; Name: "{app}\crash-*.txt"
 
 [UninstallRun]
 ; the app may still be playing in the tray
-Filename: "{sys}\taskkill.exe"; Parameters: "/f /im \"Bloody Music.exe\""; Flags: runhidden; RunOnceId: "CloseApp"
+Filename: "{sys}\taskkill.exe"; Parameters: "/f /im ""Bloody Music.exe"""; Flags: runhidden; RunOnceId: "CloseApp"
 
 [Code]
 function Relaunch: Boolean;

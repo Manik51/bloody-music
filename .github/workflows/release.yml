@@ -23,6 +23,7 @@ jobs:
   android:
     name: Android phone and TV
     uses: ./.github/workflows/android-apk.yml
+    secrets: inherit
 
   desktop:
     name: Windows and Linux desktop

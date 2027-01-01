@@ -31,8 +31,17 @@ jobs:
       - name: Build Bloody Music Phone Release APK
         run: ./gradlew :android:assemblePhoneRelease --no-daemon
 
-      - name: Upload APK Artifact
+      - name: Build Bloody Music TV Release APK
+        run: ./gradlew :android:assembleTvRelease --no-daemon
+
+      - name: Upload Phone APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: BloodyMusic-phone-release
           path: android/build/outputs/apk/phone/release/*.apk
+
+      - name: Upload TV APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BloodyMusic-tv-release
+          path: android/build/outputs/apk/tv/release/*.apk

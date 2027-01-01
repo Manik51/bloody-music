@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Bloody Music
+GenericName=Music player
+Comment=Music from YouTube, radio and your own files
+Exec=bloody-music %u
+Icon=bloody-music
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=music;player;youtube;radio;flac;lyrics;
+StartupWMClass=bloody-music
